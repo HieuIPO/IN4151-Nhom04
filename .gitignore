@@ -1,0 +1,39 @@
+# Bản Word cũ, không phải nguồn chuẩn
+/Bao_cao_Nhom04.docx
+/Phan_cong_Nhom04.docx
+/Phu_luc_du_lieu_Nhom04_v1_1.docx
+/Phu_luc_du_lieu_Nhom04_v1_2.docx
+
+# Word/Office lock, recovery
+~$*
+*.asd
+*.wbk
+
+# IDE and .NET output
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+
+# Secrets / local environment (keep *.example templates)
+.env
+.env.*
+!.env.example
+appsettings.Development.json
+appsettings.Local.json
+*.secrets.json
+*.pfx
+*.key
+
+# SQL backups/data/logs and machine-specific artifacts
+*.bak
+*.mdf
+*.ndf
+*.ldf
+*.trn
+*.log
+
+# Build and test scratch
+TestResults/
+*.tmp
