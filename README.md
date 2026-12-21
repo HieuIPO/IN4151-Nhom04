@@ -32,4 +32,4 @@
 - Bài 3: tổng duyệt 30/12; demo dự kiến 31/12.
 - Báo cáo cuối: chốt minh chứng 05/01/2027, xuất PDF 06/01; hạn trước 07/01.
 
-Kho này hiện là **Git cục bộ**. Muốn chia sẻ và nhận nhánh/PR qua Internet, Hiếu cần tạo kho **private** trên GitHub hoặc nền tảng tương đương rồi thêm `remote`; không tự công khai báo cáo/đề bài.
+Kho GitHub của nhóm: https://github.com/HieuIPO/IN4151-Nhom04 (**Public**, theo lựa chọn của Hiếu). Nhóm có thể chia sẻ link này; trước mỗi lần đẩy lên, rà lại file Word và mã nguồn để không công khai thông tin cá nhân, mật khẩu hoặc dữ liệu thật. Thành viên cần được Hiếu mời làm cộng tác viên để đẩy nhánh.
