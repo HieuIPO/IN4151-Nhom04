@@ -1,0 +1,55 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT">
+  <diagram id="distributed04" name="So do he thong phan tan">
+    <mxGraphModel dx="1535" dy="691" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1340" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=19;fontStyle=1;fontColor=#15324B;" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;KIẾN TRÚC HỆ THỐNG CƠ SỞ DỮ LIỆU PHÂN TÁN – NHÓM 04&lt;/font&gt;" vertex="1">
+          <mxGeometry height="45" width="1000" x="170" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="cl" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=13;strokeWidth=2;fillColor=#EAF3FF;strokeColor=#2867A5;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;TRẠM CL – CAO LÃNH&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;font size=&quot;3&quot;&gt;TV1 – Hiếu&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;font size=&quot;3&quot;&gt;&lt;br&gt;SQL_CL | N04_CL&lt;br&gt;Cửa hàng CL-CH-01&lt;br&gt;&lt;br&gt;&lt;b&gt;Sở hữu:&lt;/b&gt;&lt;br&gt;KHACHHANG, DONDAT khách CL&lt;br&gt;TONKHO, GIUHANG cửa hàng CL&lt;br&gt;Chủ ghi TRAM, CUAHANG, SANPHAM_CORE&lt;br&gt;SANPHAM_DESC lưu tại CL&lt;/font&gt;" vertex="1">
+          <mxGeometry height="330" width="355" x="35" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="sd" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=13;strokeWidth=2;fillColor=#ECF8F1;strokeColor=#258052;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;TRẠM SD – SA ĐÉC&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;font size=&quot;3&quot;&gt;TV2 – Chiến&lt;br&gt;&lt;br&gt;SQL_SD | N04_SD&lt;br&gt;Cửa hàng SD-CH-01&lt;br&gt;&lt;br&gt;&lt;b&gt;Sở hữu:&lt;/b&gt;&lt;br&gt;KHACHHANG, DONDAT khách SD&lt;br&gt;TONKHO, GIUHANG cửa hàng SD&lt;br&gt;Bản sao danh mục và SANPHAM_CORE&lt;br&gt;Giữ hàng tại cửa hàng SD&lt;/font&gt;" vertex="1">
+          <mxGeometry height="330" width="355" x="480" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="hng" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=13;strokeWidth=2;fillColor=#FFF4E8;strokeColor=#B87524;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;TRẠM HNG – HỒNG NGỰ&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;font size=&quot;3&quot;&gt;TV3 – Tú&lt;br&gt;&lt;br&gt;SQL_HNG | N04_HNG&lt;br&gt;Cửa hàng HNG-CH-01&lt;br&gt;&lt;br&gt;&lt;b&gt;Sở hữu:&lt;/b&gt;&lt;br&gt;KHACHHANG, DONDAT khách HNG&lt;br&gt;TONKHO, GIUHANG cửa hàng HNG&lt;br&gt;Bản sao danh mục và SANPHAM_CORE&lt;br&gt;Giữ hàng tại cửa hàng HNG&lt;/font&gt;" vertex="1">
+          <mxGeometry height="330" width="355" x="926" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="net" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=13;fillColor=#F1F4F7;strokeColor=#536779;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;LAN / Wi-Fi nội bộ tin cậy – kết nối ngang hàng giữa ba SQL Server&lt;/font&gt;" vertex="1">
+          <mxGeometry height="55" width="720" x="300" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="app" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fillColor=#FFFBEA;strokeColor=#B28A25;strokeWidth=2;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;ỨNG DỤNG C# WINDOWS FORMS – TV4 KHẢI&lt;/b&gt;&lt;br&gt;Chạy trên laptop CL khi demo | Đăng nhập theo trạm | Kết nối ba trạm qua cấu hình&lt;/font&gt;" vertex="1">
+          <mxGeometry height="85" width="720" x="300" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="note" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontColor=#34495E;" value="Đơn được quản lý tại trạm khách; TONKHO và GIUHANG thuộc trạm cửa hàng nhận.&lt;br&gt;Nhân bản SANPHAM_CORE và đồng bộ danh mục theo chiều CL → SD/HNG." vertex="1">
+          <mxGeometry height="55" width="840" x="240" y="745" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="cl" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;strokeWidth=2;strokeColor=#536779;" target="net" value="LAN / Wi-Fi">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="hng" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;strokeWidth=2;strokeColor=#536779;" target="net" value="LAN / Wi-Fi">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="app" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;strokeWidth=2;strokeColor=#B28A25;" target="net" value="Truy cập ba trạm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;strokeWidth=2;strokeColor=#8A5CC2;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="390" y="200.0000000000001" as="sourcePoint" />
+            <mxPoint x="480" y="200.0000000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;strokeWidth=2;strokeColor=#8A5CC2;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="390" y="395.0000000000001" as="sourcePoint" />
+            <mxPoint x="925" y="395.0000000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="sd" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;strokeWidth=2;strokeColor=#536779;" target="net" value="LAN / Wi-Fi">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
